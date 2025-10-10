@@ -27,6 +27,11 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        {/* BackGround */}
+      <div className="fixed inset-0 pointer-events-none">
+        <div className="absolute inset-0 bg-emerald-50"></div>  
+      </div>
+
         {children}
       </body>
     </html>
